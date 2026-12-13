@@ -66,3 +66,4 @@ Use the host tempo sync option on the modulation controls so the filter movement
 Tal Filter 2 is a product of TAL Software. Windows is a trademark of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies GmbH. All other trademarks belong to their respective owners.
 
 <!-- m:52608aa001 -->
+
